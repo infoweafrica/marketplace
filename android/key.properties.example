@@ -1,0 +1,10 @@
+## Copy this file to android/key.properties (same folder) and fill in your
+## real values. key.properties is gitignored — never commit it or the keystore.
+##
+## storeFile is relative to android/app/ (e.g. ../keystore/upload-keystore.jks
+## puts the actual .jks file in android/keystore/, which is also gitignored).
+
+storePassword=CHANGE_ME
+keyPassword=CHANGE_ME
+keyAlias=upload
+storeFile=../keystore/upload-keystore.jks

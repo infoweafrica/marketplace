@@ -1,0 +1,1 @@
+-- superseded, see 20260528120000_create_chat_system.sql

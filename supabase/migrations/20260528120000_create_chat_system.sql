@@ -1,0 +1,1 @@
+-- superseded: real chat system lives in a hand-built 'messages' table (chat_id, voice notes, price offers); this migration's schema was never used and was marked applied via migration repair

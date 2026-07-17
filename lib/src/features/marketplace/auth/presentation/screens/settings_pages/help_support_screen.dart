@@ -1,0 +1,1 @@
+import 'package:flutter/material.dart'; class HelpSupportScreen extends StatelessWidget { const HelpSupportScreen({super.key}); @override Widget build(BuildContext c) => Scaffold(appBar: AppBar(title: const Text('Help & Support')), body: const Center(child: Text('Help & Support'))); }
